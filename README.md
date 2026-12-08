@@ -35,7 +35,7 @@ I am an undergraduate student in **Computer Science and Technology at Nanjing Un
 ### 📚 Selected Publications
 
 <!-- RESEARCH:START -->
-[![Google Scholar citations](https://img.shields.io/badge/Citations-267-1d5c47?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) [![h-index](https://img.shields.io/badge/h--index-7-295c99?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) [![i10-index](https://img.shields.io/badge/i10--index-6-573099?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) <sub>· Google Scholar · Updated 2026-12-07 UTC · Refreshed daily</sub>
+[![Google Scholar citations](https://img.shields.io/badge/Citations-267-1d5c47?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) [![h-index](https://img.shields.io/badge/h--index-7-295c99?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) [![i10-index](https://img.shields.io/badge/i10--index-6-573099?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) <sub>· CiteBeat · Google Scholar · Updated 2026-12-07 UTC · Synced via CiteBeat & Actions</sub>
 
 #### Accepted Conference Papers (6)
 

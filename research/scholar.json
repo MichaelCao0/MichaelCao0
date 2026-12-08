@@ -1,40 +1,16 @@
 {
-  "source": "Google Scholar",
+  "source": "CiteBeat · Google Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
   "updated_utc": "2026-12-07",
+  "fetched_at": "2026-12-07T00:00:00.000Z",
   "citations": 267,
   "h_index": 7,
   "i10_index": 6,
   "papers": {
-    "2osOgNQ5qMEC": {
-      "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 87,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585"
-    },
-    "u5HHmVD_uO8C": {
-      "title": "Safedialbench: A fine-grained safety benchmark for large language models in multi-turn dialogues with diverse jailbreak attacks",
-      "citations": 52,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894"
-    },
-    "Y0pCki6q_DkC": {
-      "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 48,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963"
-    },
     "zYLM7Y9cAGgC": {
       "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation",
       "citations": 31,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661"
-    },
-    "W7OEmFMy1HYC": {
-      "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
-      "citations": 21,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874"
-    },
-    "_FxGoFyzp5QC": {
-      "title": "Roborouter: Training-free policy routing for robotic manipulation",
-      "citations": 14,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8308896708102648776"
     },
     "roLk4NBRz8UC": {
       "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
@@ -46,15 +22,40 @@
       "citations": 6,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230"
     },
-    "UebtZRa9Y70C": {
-      "title": "Stabilizing language models under continual learning via condition-anchored distillation",
-      "citations": 1,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12965736311673186828"
+    "W7OEmFMy1HYC": {
+      "title": "Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering Tasks with Generative Optimization",
+      "citations": 21,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874"
+    },
+    "2osOgNQ5qMEC": {
+      "title": "OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs",
+      "citations": 87,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585"
+    },
+    "u5HHmVD_uO8C": {
+      "title": "SafeDialBench: A Fine-Grained Safety Evaluation Benchmark for Large Language Models in Multi-Turn Dialogues with Diverse Jailbreak Attacks",
+      "citations": 52,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894"
     },
     "hqOjcs7Dif8C": {
       "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
       "citations": 0,
       "cited_by_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ:hqOjcs7Dif8C"
+    },
+    "UebtZRa9Y70C": {
+      "title": "Stabilizing Language Models under Continual Learning via Condition-Anchored Distillation",
+      "citations": 1,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12965736311673186828"
+    },
+    "Y0pCki6q_DkC": {
+      "title": "The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook",
+      "citations": 48,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963"
+    },
+    "_FxGoFyzp5QC": {
+      "title": "RoboRouter: Training-Free Policy Routing for Robotic Manipulation",
+      "citations": 14,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8308896708102648776"
     }
   }
 }
