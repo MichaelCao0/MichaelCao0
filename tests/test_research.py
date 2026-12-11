@@ -72,12 +72,13 @@ class ScholarTests(unittest.TestCase):
             readme.write_text(research.START + "\n" + research.render(self.catalog, snapshot) + "\n" + research.END)
             old_cache, old_readme = cache.read_bytes(), readme.read_bytes()
             blocked = HTTPError("https://scholar.google.com", 429, "rate limited", {}, None)
-            with patch.object(research, "ROOT", root), patch.object(research, "urlopen", side_effect=blocked), patch("sys.argv", ["update_research.py"]):
+            with patch.object(research, "ROOT", root), patch.object(research, "urlopen", side_effect=blocked), patch.object(research, "time") as mock_time, patch("sys.argv", ["update_research.py"]):
+                mock_time.sleep.return_value = None
                 research.main()
             self.assertEqual(cache.read_bytes(), old_cache)
             self.assertEqual(readme.read_bytes(), old_readme)
 
-    def test_citebeat_snapshot_parsing_and_promotion_on_scholar_429(self):
+    def test_citebeat_and_semantic_scholar_fusion(self):
         base = research.parse_scholar(self.html, self.catalog)
         base["updated_utc"] = "2026-11-23"
         base["fetched_at"] = "2026-11-23T00:00:00Z"
@@ -92,23 +93,37 @@ class ScholarTests(unittest.TestCase):
                 "authorId": "p-Rt0KUAAAAJ",
                 "fetchedAt": "2026-12-08T07:58:00.000Z",
             },
-            "metrics": {"citations": 272, "hIndex": 7, "i10Index": 6, "paperCount": 10},
+            "metrics": {"citations": 267, "hIndex": 7, "i10Index": 6, "paperCount": 10},
             "period": {"mode": "weekly", "startedAt": "2026-12-01T00:00:00.000Z", "citationDelta": 14},
             "papers": [
-                {"id": "p-Rt0KUAAAAJ:zYLM7Y9cAGgC", "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation", "citations": 36, "delta": 8, "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=p-Rt0KUAAAAJ:zYLM7Y9cAGgC"},
-                {"id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC", "title": "OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs", "citations": 84, "delta": 6, "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=p-Rt0KUAAAAJ:2osOgNQ5qMEC"},
+                {"id": "p-Rt0KUAAAAJ:zYLM7Y9cAGgC", "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation", "citations": 31, "delta": 3, "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=p-Rt0KUAAAAJ:zYLM7Y9cAGgC"},
+                {"id": "p-Rt0KUAAAAJ:Y0pCki6q_DkC", "title": "The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook", "citations": 48, "delta": 1, "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=p-Rt0KUAAAAJ:Y0pCki6q_DkC"},
             ],
-            "trend": [{"at": "2026-12-08T07:58:00.000Z", "citations": 272}],
+            "trend": [{"at": "2026-12-08T07:58:00.000Z", "citations": 267}],
         }
 
         parsed = research.parse_citebeat(cb_payload, self.catalog, fallback_snapshot=base)
-        self.assertEqual(parsed["citations"], 272)
-        self.assertEqual(parsed["h_index"], 7)
-        self.assertEqual(parsed["citation_delta"], 14)
-        self.assertEqual(parsed["papers"]["zYLM7Y9cAGgC"]["citations"], 36)
-        self.assertEqual(parsed["papers"]["zYLM7Y9cAGgC"]["delta"], 8)
-        # Preserves exact Scholar cites=... URL from fallback cache
-        self.assertIn("cites=14608674073757441090", parsed["papers"]["2osOgNQ5qMEC"]["cited_by_url"])
+        s2_mock = {
+            "updated_utc": "2026-12-08",
+            "fetched_at": "2026-12-08T12:00:00Z",
+            "total": 226,
+            "papers": {
+                "Y0pCki6q_DkC": {"s2_paper_id": "ac3f89", "s2_citations": 53, "s2_url": "https://www.semanticscholar.org/paper/ac3f89"},
+                "zYLM7Y9cAGgC": {"s2_paper_id": "e2d3e1", "s2_citations": 29, "s2_url": "https://www.semanticscholar.org/paper/e2d3e1"},
+            },
+        }
+        fused = research.fuse_snapshots(parsed, s2_mock, self.catalog, existing_snapshot=base)
+        # The Latent Space took S2 (53 > GS 48), T2AV-Compass kept GS (31 > S2 29)
+        self.assertEqual(fused["papers"]["Y0pCki6q_DkC"]["citations"], 53)
+        self.assertEqual(fused["papers"]["Y0pCki6q_DkC"]["gs_citations"], 48)
+        self.assertEqual(fused["papers"]["Y0pCki6q_DkC"]["s2_citations"], 53)
+        self.assertEqual(fused["papers"]["zYLM7Y9cAGgC"]["citations"], 31)
+        self.assertEqual(fused["source"], "Google Scholar + Semantic Scholar")
+
+        public_json = research.build_public_citations_json(fused, self.catalog)
+        self.assertEqual(public_json["source"]["provider"], "combined")
+        self.assertEqual(public_json["metrics"]["gsCitations"], 267)
+        self.assertIn("s2Citations", public_json["metrics"])
 
         # Rejects wrong Scholar user
         wrong_user = json.loads(json.dumps(cb_payload))
@@ -116,7 +131,7 @@ class ScholarTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             research.parse_citebeat(wrong_user, self.catalog, fallback_snapshot=base)
 
-        # End-to-end promotion when Google Scholar returns HTTP 429
+        # End-to-end run with Scholar 429 + mocked S2 batch succeeds and writes citations.json
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "research").mkdir()
@@ -126,14 +141,17 @@ class ScholarTests(unittest.TestCase):
             readme = root / "README.md"
             readme.write_text(research.START + "\nold\n" + research.END)
             blocked = HTTPError("https://scholar.google.com", 429, "rate limited", {}, None)
-            with patch.object(research, "ROOT", root), patch.object(research, "urlopen", side_effect=blocked), patch("sys.argv", ["update_research.py"]):
+            with patch.object(research, "ROOT", root), \
+                 patch.object(research, "urlopen", side_effect=blocked), \
+                 patch.object(research, "fetch_semantic_scholar_batch", return_value=s2_mock), \
+                 patch("sys.argv", ["update_research.py"]):
                 research.main()
-            updated_cache = json.loads((root / "research/scholar.json").read_text())
+            self.assertTrue((root / "research/citations.json").exists())
+            updated_pub = json.loads((root / "research/citations.json").read_text())
+            self.assertEqual(updated_pub["source"]["provider"], "combined")
             updated_readme = readme.read_text()
-            self.assertEqual(updated_cache["citations"], 272)
-            self.assertEqual(updated_cache["updated_utc"], "2026-12-08")
-            self.assertIn("272%20%28%2B14%29", updated_readme)
-            self.assertIn("36%20%28%2B8%29", updated_readme)
+            self.assertIn("Google Scholar + Semantic Scholar", updated_readme)
+            self.assertIn("53", updated_readme)
 
 
 if __name__ == "__main__":

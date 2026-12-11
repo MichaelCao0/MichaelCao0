@@ -95,16 +95,16 @@
   <g transform="translate(323, 162)">
     <rect width="274" height="74" rx="9" fill="#FFFFFF" fill-opacity="0.9" stroke="#E2DDD1" />
     <path d="M10 1H264" stroke="#295C99" stroke-width="2" />
-    <text x="16" y="31" class="metric-val">5</text>
-    <text x="39" y="29" class="metric-lbl" style="fill:#295C99">TOP-TIER VENUES</text>
-    <text x="16" y="54" class="metric-sub">ICML · NeurIPS · ICLR · EMNLP · CVPR</text>
+    <text x="16" y="31" class="metric-val">4</text>
+    <text x="39" y="29" class="metric-lbl" style="fill:#295C99">MAJOR VENUES</text>
+    <text x="16" y="54" class="metric-sub">ICML · NeurIPS · ICLR · EMNLP</text>
   </g>
 
   <g transform="translate(612, 162)">
     <rect width="274" height="74" rx="9" fill="#FFFFFF" fill-opacity="0.9" stroke="#E2DDD1" />
     <path d="M10 1H264" stroke="#B86B1D" stroke-width="2" />
-    <text x="16" y="31" class="metric-val">Oral</text>
-    <text x="72" y="29" class="metric-lbl" style="fill:#8F4D08">SPOTLIGHT HIGHLIGHT</text>
-    <text x="16" y="54" class="metric-sub">T2AV-Compass · CVPR 2026 VGBE</text>
+    <text x="16" y="31" class="metric-val">2</text>
+    <text x="39" y="29" class="metric-lbl" style="fill:#8F4D08">WORKSHOPS</text>
+    <text x="16" y="54" class="metric-sub">CVPR VGBE Oral · AACL ARRSI</text>
   </g>
 </svg>

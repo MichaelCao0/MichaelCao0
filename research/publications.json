@@ -1,15 +1,17 @@
 {
   "scholar_user": "p-Rt0KUAAAAJ",
   "scholar_name": "Zhe Cao",
+  "s2_author": "2345895060",
   "publications": [
     {
       "id": "zYLM7Y9cAGgC",
+      "s2_id": "ARXIV:2512.21094",
       "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation",
       "group": "Conference papers",
       "topic": "MLLMs",
       "featured": true,
       "role": "Co-First*",
-      "venue": "ICML 2026 · CVPR 2026 VGBE Oral",
+      "venue": "ICML 2026 · CVPR 2026 VGBE Workshop Oral",
       "venue_sources": [
         "https://proceedings.mlr.press/v306/cao26v.html",
         "https://michaelcao0.github.io/"
@@ -22,6 +24,7 @@
     },
     {
       "id": "roLk4NBRz8UC",
+      "s2_id": "ARXIV:2607.12820",
       "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
       "group": "Conference papers",
       "topic": "MLLMs",
@@ -38,6 +41,7 @@
     },
     {
       "id": "YsMSGLbcyi4C",
+      "s2_id": "ARXIV:2606.03614",
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
       "group": "Conference papers",
       "topic": "MLLMs",
@@ -52,6 +56,7 @@
     },
     {
       "id": "W7OEmFMy1HYC",
+      "s2_id": "ARXIV:2604.12290",
       "title": "Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering Tasks with Generative Optimization",
       "group": "Conference papers",
       "topic": "Agentic AI",
@@ -68,6 +73,7 @@
     },
     {
       "id": "2osOgNQ5qMEC",
+      "s2_id": "ARXIV:2510.10689",
       "title": "OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs",
       "group": "Conference papers",
       "topic": "MLLMs",
@@ -83,6 +89,7 @@
     },
     {
       "id": "u5HHmVD_uO8C",
+      "s2_id": "ARXIV:2502.11090",
       "title": "SafeDialBench: A Fine-Grained Safety Evaluation Benchmark for Large Language Models in Multi-Turn Dialogues with Diverse Jailbreak Attacks",
       "group": "Conference papers",
       "topic": "Agentic AI",
@@ -112,6 +119,7 @@
     },
     {
       "id": "UebtZRa9Y70C",
+      "s2_id": "ARXIV:2610.06940",
       "title": "Stabilizing Language Models under Continual Learning via Condition-Anchored Distillation",
       "group": "Preprints",
       "topic": "Agentic AI",
@@ -126,6 +134,7 @@
     },
     {
       "id": "Y0pCki6q_DkC",
+      "s2_id": "ARXIV:2604.02029",
       "title": "The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook",
       "group": "Preprints",
       "topic": "World Models",
@@ -140,6 +149,7 @@
     },
     {
       "id": "_FxGoFyzp5QC",
+      "s2_id": "ARXIV:2603.07892",
       "title": "RoboRouter: Training-Free Policy Routing for Robotic Manipulation",
       "group": "Preprints",
       "topic": "World Models",

@@ -1,61 +1,112 @@
 {
-  "source": "Google Scholar",
+  "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
   "updated_utc": "2026-12-11",
-  "fetched_at": "2026-12-11T16:38:06Z",
-  "citations": 267,
+  "fetched_at": "2026-12-11T19:24:56Z",
+  "citations": 268,
+  "gs_citations": 267,
   "h_index": 7,
   "i10_index": 6,
   "papers": {
-    "2osOgNQ5qMEC": {
-      "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 87,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585"
-    },
-    "u5HHmVD_uO8C": {
-      "title": "Safedialbench: A fine-grained safety benchmark for large language models in multi-turn dialogues with diverse jailbreak attacks",
-      "citations": 52,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894"
-    },
-    "Y0pCki6q_DkC": {
-      "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 48,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963"
-    },
     "zYLM7Y9cAGgC": {
       "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation",
       "citations": 31,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661"
-    },
-    "W7OEmFMy1HYC": {
-      "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
-      "citations": 21,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874"
-    },
-    "_FxGoFyzp5QC": {
-      "title": "Roborouter: Training-free policy routing for robotic manipulation",
-      "citations": 14,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8308896708102648776"
+      "gs_citations": 31,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
+      "s2_citations": 29,
+      "s2_url": "https://www.semanticscholar.org/paper/e2d3e10c56d185113ff4376b8b923cf92cccb1b7",
+      "s2_paper_id": "e2d3e10c56d185113ff4376b8b923cf92cccb1b7"
     },
     "roLk4NBRz8UC": {
       "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
       "citations": 7,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17713668957479554074"
+      "gs_citations": 7,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17713668957479554074",
+      "s2_citations": 6,
+      "s2_url": "https://www.semanticscholar.org/paper/9114866a88038273e9c83240736fea8550f5ec92",
+      "s2_paper_id": "9114866a88038273e9c83240736fea8550f5ec92"
     },
     "YsMSGLbcyi4C": {
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
       "citations": 6,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230"
+      "gs_citations": 6,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
+      "s2_citations": 4,
+      "s2_url": "https://www.semanticscholar.org/paper/e290a53f70d7bd71e59450096bc752db6a92c9b8",
+      "s2_paper_id": "e290a53f70d7bd71e59450096bc752db6a92c9b8"
     },
-    "UebtZRa9Y70C": {
-      "title": "Stabilizing language models under continual learning via condition-anchored distillation",
-      "citations": 1,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12965736311673186828"
+    "W7OEmFMy1HYC": {
+      "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
+      "citations": 21,
+      "gs_citations": 21,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
+      "s2_citations": 20,
+      "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
+      "s2_paper_id": "79751c9c6ec72a5d6cef9f47178646f22d068e4a"
+    },
+    "2osOgNQ5qMEC": {
+      "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
+      "citations": 87,
+      "gs_citations": 87,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
+      "s2_citations": 77,
+      "s2_url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2",
+      "s2_paper_id": "b74307e11deeda40470b20685bb9808379e18cb2"
+    },
+    "u5HHmVD_uO8C": {
+      "title": "Safedialbench: A fine-grained safety benchmark for large language models in multi-turn dialogues with diverse jailbreak attacks",
+      "citations": 52,
+      "gs_citations": 52,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894",
+      "s2_citations": 35,
+      "s2_url": "https://www.semanticscholar.org/paper/aa52e7a225c53f40e28a84626a369e25b3bc37a3",
+      "s2_paper_id": "aa52e7a225c53f40e28a84626a369e25b3bc37a3"
     },
     "hqOjcs7Dif8C": {
       "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
       "citations": 0,
+      "gs_citations": 0,
       "cited_by_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&pagesize=100&citation_for_view=p-Rt0KUAAAAJ:hqOjcs7Dif8C"
+    },
+    "UebtZRa9Y70C": {
+      "title": "Stabilizing language models under continual learning via condition-anchored distillation",
+      "citations": 1,
+      "gs_citations": 1,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12965736311673186828",
+      "s2_citations": 1,
+      "s2_url": "https://www.semanticscholar.org/paper/7fb05ad81763ec73ed6c159ca07de76145146164",
+      "s2_paper_id": "7fb05ad81763ec73ed6c159ca07de76145146164"
+    },
+    "Y0pCki6q_DkC": {
+      "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
+      "citations": 49,
+      "gs_citations": 48,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
+      "s2_citations": 49,
+      "s2_url": "https://www.semanticscholar.org/paper/ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a",
+      "s2_paper_id": "ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a"
+    },
+    "_FxGoFyzp5QC": {
+      "title": "Roborouter: Training-free policy routing for robotic manipulation",
+      "citations": 14,
+      "gs_citations": 14,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8308896708102648776",
+      "s2_citations": 9,
+      "s2_url": "https://www.semanticscholar.org/paper/cc98561fddf03e2713332a39c83894cc7d2cd7e5",
+      "s2_paper_id": "cc98561fddf03e2713332a39c83894cc7d2cd7e5"
+    }
+  },
+  "s2_citations": 230,
+  "sources": {
+    "google_scholar": {
+      "citations": 267,
+      "updated_utc": "2026-12-11",
+      "fetched_at": "2026-12-11T16:38:06Z"
+    },
+    "semantic_scholar": {
+      "citations": 230,
+      "updated_utc": "2026-12-11",
+      "fetched_at": "2026-12-11T19:24:56Z"
     }
   }
 }
