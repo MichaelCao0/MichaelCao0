@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:24:56Z",
+  "generatedAt": "2026-12-11T19:26:03Z",
   "generator": {
     "name": "CiteBeat+S2-Fusion",
     "version": "1.0.0"
@@ -11,7 +11,7 @@
     "authorId": "p-Rt0KUAAAAJ",
     "s2AuthorId": "2345895060",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en",
-    "fetchedAt": "2026-12-11T19:24:56Z"
+    "fetchedAt": "2026-12-11T19:26:03Z"
   },
   "metrics": {
     "citations": 268,
@@ -128,7 +128,7 @@
   ],
   "trend": [
     {
-      "at": "2026-12-11T19:24:56Z",
+      "at": "2026-12-11T19:26:03Z",
       "citations": 268
     }
   ],
@@ -136,12 +136,12 @@
     "google_scholar": {
       "citations": 267,
       "updated_utc": "2026-12-11",
-      "fetched_at": "2026-12-11T16:38:06Z"
+      "fetched_at": "2026-12-11T19:24:56Z"
     },
     "semantic_scholar": {
       "citations": 230,
       "updated_utc": "2026-12-11",
-      "fetched_at": "2026-12-11T19:24:56Z"
+      "fetched_at": "2026-12-11T19:26:03Z"
     }
   }
 }
