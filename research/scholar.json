@@ -2,7 +2,7 @@
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
   "updated_utc": "2026-12-13",
-  "fetched_at": "2026-12-13T12:21:24Z",
+  "fetched_at": "2026-12-13T14:36:09Z",
   "citations": 268,
   "gs_citations": 267,
   "h_index": 7,
@@ -100,13 +100,13 @@
   "sources": {
     "google_scholar": {
       "citations": 267,
-      "updated_utc": "2026-12-11",
-      "fetched_at": "2026-12-11T19:26:03Z"
+      "updated_utc": "2026-12-13",
+      "fetched_at": "2026-12-13T12:21:24Z"
     },
     "semantic_scholar": {
       "citations": 230,
       "updated_utc": "2026-12-13",
-      "fetched_at": "2026-12-13T12:21:24Z"
+      "fetched_at": "2026-12-13T14:36:09Z"
     }
   }
 }
