@@ -1,10 +1,10 @@
 {
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
-  "updated_utc": "2026-12-13",
-  "fetched_at": "2026-12-13T14:36:09Z",
-  "citations": 268,
-  "gs_citations": 267,
+  "updated_utc": "2026-12-14",
+  "fetched_at": "2026-12-14T15:54:28Z",
+  "citations": 273,
+  "gs_citations": 273,
   "h_index": 7,
   "i10_index": 6,
   "papers": {
@@ -37,8 +37,8 @@
     },
     "W7OEmFMy1HYC": {
       "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
-      "citations": 21,
-      "gs_citations": 21,
+      "citations": 22,
+      "gs_citations": 22,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2_citations": 20,
       "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
@@ -46,8 +46,8 @@
     },
     "2osOgNQ5qMEC": {
       "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 87,
-      "gs_citations": 87,
+      "citations": 90,
+      "gs_citations": 90,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2_citations": 77,
       "s2_url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2",
@@ -79,8 +79,8 @@
     },
     "Y0pCki6q_DkC": {
       "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 49,
-      "gs_citations": 48,
+      "citations": 50,
+      "gs_citations": 50,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
       "s2_citations": 49,
       "s2_url": "https://www.semanticscholar.org/paper/ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a",
@@ -99,9 +99,9 @@
   "s2_citations": 230,
   "sources": {
     "google_scholar": {
-      "citations": 267,
-      "updated_utc": "2026-12-13",
-      "fetched_at": "2026-12-13T12:21:24Z"
+      "citations": 273,
+      "updated_utc": "2026-12-14",
+      "fetched_at": "2026-12-14T15:54:28Z"
     },
     "semantic_scholar": {
       "citations": 230,
