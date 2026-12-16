@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T20:28:55Z",
+  "generatedAt": "2026-12-16T12:35:48Z",
   "generator": {
     "name": "CiteBeat+S2-Fusion",
     "version": "1.0.0"
@@ -11,7 +11,7 @@
     "authorId": "p-Rt0KUAAAAJ",
     "s2AuthorId": "2345895060",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en",
-    "fetchedAt": "2026-12-15T20:28:55Z"
+    "fetchedAt": "2026-12-16T12:35:48Z"
   },
   "metrics": {
     "citations": 273,
@@ -19,7 +19,7 @@
     "i10Index": 6,
     "paperCount": 10,
     "gsCitations": 273,
-    "s2Citations": 230
+    "s2Citations": 233
   },
   "period": {
     "mode": "combined",
@@ -34,7 +34,7 @@
       "gsCitations": 90,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
-      "s2Citations": 77,
+      "s2Citations": 79,
       "s2Url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2"
     },
     {
@@ -94,7 +94,7 @@
       "gsCitations": 7,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17713668957479554074",
-      "s2Citations": 6,
+      "s2Citations": 7,
       "s2Url": "https://www.semanticscholar.org/paper/9114866a88038273e9c83240736fea8550f5ec92"
     },
     {
@@ -128,20 +128,20 @@
   ],
   "trend": [
     {
-      "at": "2026-12-15T20:28:55Z",
+      "at": "2026-12-16T12:35:48Z",
       "citations": 273
     }
   ],
   "sources": {
     "google_scholar": {
       "citations": 273,
-      "updated_utc": "2026-12-14",
-      "fetched_at": "2026-12-14T15:54:28Z"
-    },
-    "semantic_scholar": {
-      "citations": 230,
       "updated_utc": "2026-12-15",
       "fetched_at": "2026-12-15T20:28:55Z"
+    },
+    "semantic_scholar": {
+      "citations": 233,
+      "updated_utc": "2026-12-16",
+      "fetched_at": "2026-12-16T12:35:48Z"
     }
   }
 }
