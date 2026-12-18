@@ -1,8 +1,8 @@
 {
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
-  "updated_utc": "2026-12-16",
-  "fetched_at": "2026-12-16T12:35:48Z",
+  "updated_utc": "2026-12-18",
+  "fetched_at": "2026-12-18T06:50:20Z",
   "citations": 273,
   "gs_citations": 273,
   "h_index": 7,
@@ -13,7 +13,7 @@
       "citations": 31,
       "gs_citations": 31,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
-      "s2_citations": 29,
+      "s2_citations": 31,
       "s2_url": "https://www.semanticscholar.org/paper/e2d3e10c56d185113ff4376b8b923cf92cccb1b7",
       "s2_paper_id": "e2d3e10c56d185113ff4376b8b923cf92cccb1b7"
     },
@@ -40,7 +40,7 @@
       "citations": 22,
       "gs_citations": 22,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
-      "s2_citations": 20,
+      "s2_citations": 21,
       "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
       "s2_paper_id": "79751c9c6ec72a5d6cef9f47178646f22d068e4a"
     },
@@ -96,17 +96,17 @@
       "s2_paper_id": "cc98561fddf03e2713332a39c83894cc7d2cd7e5"
     }
   },
-  "s2_citations": 233,
+  "s2_citations": 236,
   "sources": {
     "google_scholar": {
       "citations": 273,
-      "updated_utc": "2026-12-15",
-      "fetched_at": "2026-12-15T20:28:55Z"
-    },
-    "semantic_scholar": {
-      "citations": 233,
       "updated_utc": "2026-12-16",
       "fetched_at": "2026-12-16T12:35:48Z"
+    },
+    "semantic_scholar": {
+      "citations": 236,
+      "updated_utc": "2026-12-18",
+      "fetched_at": "2026-12-18T06:50:20Z"
     }
   }
 }
