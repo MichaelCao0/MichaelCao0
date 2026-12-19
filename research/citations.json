@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T06:33:05Z",
+  "generatedAt": "2026-12-19T14:29:13Z",
   "generator": {
     "name": "CiteBeat+S2-Fusion",
     "version": "1.0.0"
@@ -11,14 +11,14 @@
     "authorId": "p-Rt0KUAAAAJ",
     "s2AuthorId": "2345895060",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en",
-    "fetchedAt": "2026-12-19T06:33:05Z"
+    "fetchedAt": "2026-12-19T14:29:13Z"
   },
   "metrics": {
-    "citations": 273,
+    "citations": 280,
     "hIndex": 7,
     "i10Index": 6,
     "paperCount": 10,
-    "gsCitations": 273,
+    "gsCitations": 280,
     "s2Citations": 235
   },
   "period": {
@@ -30,8 +30,8 @@
     {
       "id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC",
       "title": "OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs",
-      "citations": 90,
-      "gsCitations": 90,
+      "citations": 92,
+      "gsCitations": 92,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2Citations": 79,
@@ -40,8 +40,8 @@
     {
       "id": "p-Rt0KUAAAAJ:u5HHmVD_uO8C",
       "title": "SafeDialBench: A Fine-Grained Safety Evaluation Benchmark for Large Language Models in Multi-Turn Dialogues with Diverse Jailbreak Attacks",
-      "citations": 52,
-      "gsCitations": 52,
+      "citations": 54,
+      "gsCitations": 54,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894",
       "s2Citations": 34,
@@ -60,8 +60,8 @@
     {
       "id": "p-Rt0KUAAAAJ:zYLM7Y9cAGgC",
       "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation",
-      "citations": 31,
-      "gsCitations": 31,
+      "citations": 32,
+      "gsCitations": 32,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
       "s2Citations": 31,
@@ -70,8 +70,8 @@
     {
       "id": "p-Rt0KUAAAAJ:W7OEmFMy1HYC",
       "title": "Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering Tasks with Generative Optimization",
-      "citations": 22,
-      "gsCitations": 22,
+      "citations": 23,
+      "gsCitations": 23,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2Citations": 21,
@@ -90,8 +90,8 @@
     {
       "id": "p-Rt0KUAAAAJ:roLk4NBRz8UC",
       "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
-      "citations": 7,
-      "gsCitations": 7,
+      "citations": 8,
+      "gsCitations": 8,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17713668957479554074",
       "s2Citations": 7,
@@ -123,25 +123,25 @@
       "citations": 0,
       "gsCitations": 0,
       "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&pagesize=100&citation_for_view=p-Rt0KUAAAAJ:hqOjcs7Dif8C"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AhqOjcs7Dif8C"
     }
   ],
   "trend": [
     {
-      "at": "2026-12-19T06:33:05Z",
-      "citations": 273
+      "at": "2026-12-19T14:29:13Z",
+      "citations": 280
     }
   ],
   "sources": {
     "google_scholar": {
-      "citations": 273,
-      "updated_utc": "2026-12-18",
-      "fetched_at": "2026-12-18T06:50:20Z"
+      "citations": 280,
+      "updated_utc": "2026-12-19",
+      "fetched_at": "2026-12-19T14:28:53.249Z"
     },
     "semantic_scholar": {
       "citations": 235,
       "updated_utc": "2026-12-19",
-      "fetched_at": "2026-12-19T06:33:05Z"
+      "fetched_at": "2026-12-19T14:29:13Z"
     }
   }
 }
