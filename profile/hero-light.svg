@@ -87,9 +87,9 @@
   <g transform="translate(34, 162)">
     <rect width="274" height="74" rx="9" fill="#FFFFFF" fill-opacity="0.9" stroke="#E2DDD1" />
     <path d="M10 1H264" stroke="#1D5C47" stroke-width="2" />
-    <text x="16" y="31" class="metric-val">10</text>
+    <text x="16" y="31" class="metric-val">12</text>
     <text x="50" y="29" class="metric-lbl">SELECTED WORKS</text>
-    <text x="16" y="54" class="metric-sub">6 peer-reviewed · 4 preprints</text>
+    <text x="16" y="54" class="metric-sub">6 conf · 1 wksp · 5 preprints</text>
   </g>
 
   <g transform="translate(323, 162)">

@@ -104,6 +104,39 @@
       }
     },
     {
+      "id": "lvsg-bench",
+      "scholar_unlisted": true,
+      "title": "LVSG-Bench: Grounded Long-Form Video-to-Script Generation with Scene and Event Diagnostics",
+      "group": "Conference papers",
+      "topic": "MLLMs",
+      "role": "2nd Author",
+      "venue": "AACL-IJCNLP 2026 ARRSI Workshop",
+      "venue_sources": [
+        "https://ar-rsi.github.io/",
+        "https://michaelcao0.github.io/"
+      ],
+      "links": {
+        "Workshop": "https://ar-rsi.github.io/"
+      }
+    },
+    {
+      "id": "3d-coding",
+      "scholar_unlisted": true,
+      "s2_id": "ARXIV:2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "group": "Preprints",
+      "topic": "World Models",
+      "venue": "arXiv 2026",
+      "venue_sources": [
+        "https://arxiv.org/abs/2612.17181"
+      ],
+      "links": {
+        "Paper": "https://arxiv.org/abs/2612.17181",
+        "Project": "https://halley-lab.github.io/3d-coding/",
+        "Collection": "https://github.com/Halley-Lab/Awesome-3D-Coding"
+      }
+    },
+    {
       "id": "hqOjcs7Dif8C",
       "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
       "group": "Preprints",

@@ -52,9 +52,12 @@ class ScholarTests(unittest.TestCase):
     def test_render_groups_and_venue_badges(self):
         snapshot = research.parse_scholar(self.html, self.catalog)
         rendered = research.render(self.catalog, snapshot)
-        self.assertIn("#### Accepted Conference Papers (6)", rendered)
-        self.assertIn("#### Preprints & Surveys (4)", rendered)
+        self.assertIn("#### Accepted Conference & Workshop Papers (7)", rendered)
+        self.assertIn("#### Preprints & Surveys (5)", rendered)
+        self.assertIn("LVSG-Bench", rendered)
+        self.assertIn("3D Coding", rendered)
         self.assertIn("b86b1d", rendered)  # Oral highlight badge
+        self.assertIn("4b5d67", rendered)  # Workshop badge
         self.assertIn("573099", rendered)  # NeurIPS badge
         self.assertIn("992939", rendered)  # EMNLP badge
 

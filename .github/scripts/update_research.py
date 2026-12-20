@@ -141,7 +141,7 @@ def parse_scholar(source, catalog):
             "gs_citations": count,
             "cited_by_url": cited_by,
         }
-    required = {paper["id"] for paper in catalog["publications"]}
+    required = {paper["id"] for paper in catalog["publications"] if not paper.get("scholar_unlisted")}
     if not required.issubset(papers):
         raise ValueError("Scholar returned a partial list; retaining the previous snapshot")
     now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
@@ -162,6 +162,19 @@ def _nonneg_int(val, field):
     if isinstance(val, bool) or not isinstance(val, int) or val < 0:
         raise ValueError(f"Invalid CiteBeat integer for {field}: {val!r}")
     return val
+
+
+def _unlisted_default(pub, catalog):
+    profile_url = "https://scholar.google.com/citations?" + urlencode(
+        {"user": catalog["scholar_user"], "hl": "en"}
+    )
+    first_link = next(iter((pub.get("links") or {}).values()), "")
+    return {
+        "title": pub["title"],
+        "citations": 0,
+        "gs_citations": 0,
+        "cited_by_url": first_link if str(first_link).startswith("https://") else profile_url,
+    }
 
 
 def parse_citebeat(payload, catalog, fallback_snapshot=None):
@@ -244,6 +257,8 @@ def parse_citebeat(payload, catalog, fallback_snapshot=None):
             merged_papers[pid] = rec
         elif prev_entry:
             merged_papers[pid] = dict(prev_entry)
+        elif pub.get("scholar_unlisted"):
+            merged_papers[pid] = _unlisted_default(pub, catalog)
         else:
             raise ValueError(f"CiteBeat snapshot missing required paper {pid}")
 
@@ -358,7 +373,10 @@ def fuse_snapshots(gs_snapshot, s2_data, catalog, existing_snapshot=None):
         pid = pub["id"]
         gs_rec = (gs_snapshot.get("papers") or {}).get(pid) or prev_papers.get(pid)
         if not gs_rec:
-            raise ValueError(f"Missing paper {pid} during GS+S2 fusion")
+            if pub.get("scholar_unlisted"):
+                gs_rec = _unlisted_default(pub, catalog)
+            else:
+                raise ValueError(f"Missing paper {pid} during GS+S2 fusion")
 
         gs_cites = int(gs_rec.get("gs_citations", gs_rec.get("citations", 0)))
         prev_rec = prev_papers.get(pid) or {}
@@ -459,7 +477,12 @@ def build_public_citations_json(snapshot, catalog):
     papers = []
     for pub in catalog["publications"]:
         pid = pub["id"]
-        rec = snapshot["papers"][pid]
+        rec = snapshot["papers"].get(pid)
+        if rec is None:
+            if pub.get("scholar_unlisted"):
+                rec = _unlisted_default(pub, catalog)
+            else:
+                raise KeyError(pid)
         entry = {
             "id": f"{catalog['scholar_user']}:{pid}",
             "title": title_by_id.get(pid, rec["title"]),
@@ -537,6 +560,8 @@ def venue_color(label):
     lower = label.lower()
     if "oral" in lower or "spotlight" in lower:
         return "b86b1d"
+    if "workshop" in lower:
+        return "4b5d67"
     if "neurips" in lower:
         return "573099"
     if "icml" in lower:
@@ -576,10 +601,15 @@ def format_venue_cell(venue):
     return "<br/>".join(f"![{part}]({single_pill(part, venue_color(part))})" for part in parts)
 
 
-def render_group_table(papers, snapshot):
+def render_group_table(papers, snapshot, catalog):
     rows = ["| Publication | Venue | Cited |", "| :--- | :--- | ---: |"]
     for paper in papers:
-        count = snapshot["papers"][paper["id"]]
+        count = snapshot["papers"].get(paper["id"])
+        if count is None:
+            if paper.get("scholar_unlisted"):
+                count = _unlisted_default(paper, catalog)
+            else:
+                raise KeyError(paper["id"])
         cite_num = count["citations"]
         delta = count.get("delta")
         cite_val = f"{cite_num} (+{delta})" if isinstance(delta, int) and delta > 0 else cite_num
@@ -615,13 +645,13 @@ def render(catalog, snapshot):
         f"[![i10-index]({badge('i10-index', snapshot['i10_index'], '573099')})]({profile}) "
         f"<sub>· {source_name}{source_detail} · Updated {snapshot['updated_utc']} UTC</sub>",
         "",
-        f"#### Accepted Conference Papers ({len(accepted)})",
+        f"#### Accepted Conference & Workshop Papers ({len(accepted)})",
         "",
-        *render_group_table(accepted, snapshot),
+        *render_group_table(accepted, snapshot, catalog),
         "",
         f"#### Preprints & Surveys ({len(preprints)})",
         "",
-        *render_group_table(preprints, snapshot),
+        *render_group_table(preprints, snapshot, catalog),
     ]
     return "\n".join(lines)
 

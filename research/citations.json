@@ -17,7 +17,7 @@
     "citations": 280,
     "hIndex": 7,
     "i10Index": 6,
-    "paperCount": 10,
+    "paperCount": 12,
     "gsCitations": 280,
     "s2Citations": 235
   },
@@ -116,6 +116,22 @@
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12965736311673186828",
       "s2Citations": 1,
       "s2Url": "https://www.semanticscholar.org/paper/7fb05ad81763ec73ed6c159ca07de76145146164"
+    },
+    {
+      "id": "p-Rt0KUAAAAJ:lvsg-bench",
+      "title": "LVSG-Bench: Grounded Long-Form Video-to-Script Generation with Scene and Event Diagnostics",
+      "citations": 0,
+      "gsCitations": 0,
+      "delta": 0,
+      "url": "https://ar-rsi.github.io/"
+    },
+    {
+      "id": "p-Rt0KUAAAAJ:3d-coding",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "citations": 0,
+      "gsCitations": 0,
+      "delta": 0,
+      "url": "https://arxiv.org/abs/2612.17181"
     },
     {
       "id": "p-Rt0KUAAAAJ:hqOjcs7Dif8C",
