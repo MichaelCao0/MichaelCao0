@@ -1,8 +1,8 @@
 {
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
-  "updated_utc": "2026-12-19",
-  "fetched_at": "2026-12-19T14:29:13Z",
+  "updated_utc": "2026-12-20",
+  "fetched_at": "2026-12-20T05:58:10Z",
   "citations": 280,
   "gs_citations": 280,
   "h_index": 7,
@@ -31,7 +31,7 @@
       "citations": 6,
       "gs_citations": 6,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
-      "s2_citations": 4,
+      "s2_citations": 5,
       "s2_url": "https://www.semanticscholar.org/paper/e290a53f70d7bd71e59450096bc752db6a92c9b8",
       "s2_paper_id": "e290a53f70d7bd71e59450096bc752db6a92c9b8"
     },
@@ -40,7 +40,7 @@
       "citations": 23,
       "gs_citations": 23,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
-      "s2_citations": 21,
+      "s2_citations": 22,
       "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
       "s2_paper_id": "79751c9c6ec72a5d6cef9f47178646f22d068e4a"
     },
@@ -61,6 +61,21 @@
       "s2_citations": 34,
       "s2_url": "https://www.semanticscholar.org/paper/aa52e7a225c53f40e28a84626a369e25b3bc37a3",
       "s2_paper_id": "aa52e7a225c53f40e28a84626a369e25b3bc37a3"
+    },
+    "lvsg-bench": {
+      "title": "LVSG-Bench: Grounded Long-Form Video-to-Script Generation with Scene and Event Diagnostics",
+      "citations": 0,
+      "gs_citations": 0,
+      "cited_by_url": "https://ar-rsi.github.io/"
+    },
+    "3d-coding": {
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "citations": 0,
+      "gs_citations": 0,
+      "cited_by_url": "https://arxiv.org/abs/2612.17181",
+      "s2_citations": 0,
+      "s2_url": "https://www.semanticscholar.org/paper/90b92dbc20c6cb22a042c4d7dda3468532327577",
+      "s2_paper_id": "90b92dbc20c6cb22a042c4d7dda3468532327577"
     },
     "hqOjcs7Dif8C": {
       "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
@@ -96,17 +111,17 @@
       "s2_paper_id": "cc98561fddf03e2713332a39c83894cc7d2cd7e5"
     }
   },
-  "s2_citations": 235,
+  "s2_citations": 237,
   "sources": {
     "google_scholar": {
       "citations": 280,
       "updated_utc": "2026-12-19",
-      "fetched_at": "2026-12-19T14:28:53.249Z"
+      "fetched_at": "2026-12-19T14:29:13Z"
     },
     "semantic_scholar": {
-      "citations": 235,
-      "updated_utc": "2026-12-19",
-      "fetched_at": "2026-12-19T14:29:13Z"
+      "citations": 237,
+      "updated_utc": "2026-12-20",
+      "fetched_at": "2026-12-20T05:58:10Z"
     }
   }
 }
