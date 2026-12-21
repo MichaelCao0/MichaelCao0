@@ -35,7 +35,7 @@ I am an undergraduate student in **Computer Science and Technology at Nanjing Un
 ### 📚 Selected Publications
 
 <!-- RESEARCH:START -->
-[![Google Scholar citations](https://img.shields.io/badge/Citations-280-1d5c47?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) [![h-index](https://img.shields.io/badge/h--index-7-295c99?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) [![i10-index](https://img.shields.io/badge/i10--index-6-573099?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) <sub>· Google Scholar + Semantic Scholar (GS 280 · S2 237) · Updated 2026-12-20 UTC</sub>
+[![Google Scholar citations](https://img.shields.io/badge/Citations-280-1d5c47?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) [![h-index](https://img.shields.io/badge/h--index-7-295c99?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) [![i10-index](https://img.shields.io/badge/i10--index-6-573099?style=flat-square)](https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en) <sub>· Google Scholar + Semantic Scholar (GS 280 · S2 240) · Updated 2026-12-21 UTC</sub>
 
 #### Accepted Conference & Workshop Papers (7)
 
