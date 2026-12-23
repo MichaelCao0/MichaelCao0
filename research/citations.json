@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:03:46Z",
+  "generatedAt": "2026-12-23T21:03:31Z",
   "generator": {
     "name": "CiteBeat+S2-Fusion",
     "version": "1.0.0"
@@ -11,15 +11,15 @@
     "authorId": "p-Rt0KUAAAAJ",
     "s2AuthorId": "2345895060",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en",
-    "fetchedAt": "2026-12-22T20:03:46Z"
+    "fetchedAt": "2026-12-23T21:03:31Z"
   },
   "metrics": {
-    "citations": 280,
+    "citations": 284,
     "hIndex": 7,
     "i10Index": 6,
     "paperCount": 12,
-    "gsCitations": 280,
-    "s2Citations": 241
+    "gsCitations": 283,
+    "s2Citations": 247
   },
   "period": {
     "mode": "combined",
@@ -34,7 +34,7 @@
       "gsCitations": 92,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
-      "s2Citations": 81,
+      "s2Citations": 83,
       "s2Url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2"
     },
     {
@@ -54,7 +54,7 @@
       "gsCitations": 50,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
-      "s2Citations": 49,
+      "s2Citations": 50,
       "s2Url": "https://www.semanticscholar.org/paper/ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a"
     },
     {
@@ -70,11 +70,11 @@
     {
       "id": "p-Rt0KUAAAAJ:W7OEmFMy1HYC",
       "title": "Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering Tasks with Generative Optimization",
-      "citations": 23,
-      "gsCitations": 23,
+      "citations": 25,
+      "gsCitations": 24,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
-      "s2Citations": 22,
+      "s2Citations": 25,
       "s2Url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a"
     },
     {
@@ -100,12 +100,20 @@
     {
       "id": "p-Rt0KUAAAAJ:YsMSGLbcyi4C",
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
-      "citations": 6,
-      "gsCitations": 6,
+      "citations": 7,
+      "gsCitations": 7,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
       "s2Citations": 5,
       "s2Url": "https://www.semanticscholar.org/paper/e290a53f70d7bd71e59450096bc752db6a92c9b8"
+    },
+    {
+      "id": "p-Rt0KUAAAAJ:hqOjcs7Dif8C",
+      "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
+      "citations": 1,
+      "gsCitations": 1,
+      "delta": 0,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16431809632511750166"
     },
     {
       "id": "p-Rt0KUAAAAJ:UebtZRa9Y70C",
@@ -134,32 +142,24 @@
       "url": "https://arxiv.org/abs/2612.17181",
       "s2Citations": 0,
       "s2Url": "https://www.semanticscholar.org/paper/90b92dbc20c6cb22a042c4d7dda3468532327577"
-    },
-    {
-      "id": "p-Rt0KUAAAAJ:hqOjcs7Dif8C",
-      "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
-      "citations": 0,
-      "gsCitations": 0,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AhqOjcs7Dif8C"
     }
   ],
   "trend": [
     {
-      "at": "2026-12-22T20:03:46Z",
-      "citations": 280
+      "at": "2026-12-23T21:03:31Z",
+      "citations": 284
     }
   ],
   "sources": {
     "google_scholar": {
-      "citations": 280,
-      "updated_utc": "2026-12-22",
-      "fetched_at": "2026-12-22T07:39:39Z"
+      "citations": 283,
+      "updated_utc": "2026-12-23",
+      "fetched_at": "2026-12-23T21:03:31Z"
     },
     "semantic_scholar": {
-      "citations": 241,
-      "updated_utc": "2026-12-22",
-      "fetched_at": "2026-12-22T20:03:46Z"
+      "citations": 247,
+      "updated_utc": "2026-12-23",
+      "fetched_at": "2026-12-23T21:03:31Z"
     }
   }
 }

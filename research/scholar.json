@@ -1,10 +1,10 @@
 {
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
-  "updated_utc": "2026-12-22",
-  "fetched_at": "2026-12-22T20:03:46Z",
-  "citations": 280,
-  "gs_citations": 280,
+  "updated_utc": "2026-12-23",
+  "fetched_at": "2026-12-23T21:03:31Z",
+  "citations": 284,
+  "gs_citations": 283,
   "h_index": 7,
   "i10_index": 6,
   "papers": {
@@ -28,8 +28,8 @@
     },
     "YsMSGLbcyi4C": {
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
-      "citations": 6,
-      "gs_citations": 6,
+      "citations": 7,
+      "gs_citations": 7,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
       "s2_citations": 5,
       "s2_url": "https://www.semanticscholar.org/paper/e290a53f70d7bd71e59450096bc752db6a92c9b8",
@@ -37,10 +37,10 @@
     },
     "W7OEmFMy1HYC": {
       "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
-      "citations": 23,
-      "gs_citations": 23,
+      "citations": 25,
+      "gs_citations": 24,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
-      "s2_citations": 22,
+      "s2_citations": 25,
       "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
       "s2_paper_id": "79751c9c6ec72a5d6cef9f47178646f22d068e4a"
     },
@@ -49,7 +49,7 @@
       "citations": 92,
       "gs_citations": 92,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
-      "s2_citations": 81,
+      "s2_citations": 83,
       "s2_url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2",
       "s2_paper_id": "b74307e11deeda40470b20685bb9808379e18cb2"
     },
@@ -79,9 +79,9 @@
     },
     "hqOjcs7Dif8C": {
       "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
-      "citations": 0,
-      "gs_citations": 0,
-      "cited_by_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AhqOjcs7Dif8C"
+      "citations": 1,
+      "gs_citations": 1,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16431809632511750166"
     },
     "UebtZRa9Y70C": {
       "title": "Stabilizing language models under continual learning via condition-anchored distillation",
@@ -97,7 +97,7 @@
       "citations": 50,
       "gs_citations": 50,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
-      "s2_citations": 49,
+      "s2_citations": 50,
       "s2_url": "https://www.semanticscholar.org/paper/ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a",
       "s2_paper_id": "ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a"
     },
@@ -111,17 +111,17 @@
       "s2_paper_id": "cc98561fddf03e2713332a39c83894cc7d2cd7e5"
     }
   },
-  "s2_citations": 241,
+  "s2_citations": 247,
   "sources": {
     "google_scholar": {
-      "citations": 280,
-      "updated_utc": "2026-12-22",
-      "fetched_at": "2026-12-22T07:39:39Z"
+      "citations": 283,
+      "updated_utc": "2026-12-23",
+      "fetched_at": "2026-12-23T21:03:31Z"
     },
     "semantic_scholar": {
-      "citations": 241,
-      "updated_utc": "2026-12-22",
-      "fetched_at": "2026-12-22T20:03:46Z"
+      "citations": 247,
+      "updated_utc": "2026-12-23",
+      "fetched_at": "2026-12-23T21:03:31Z"
     }
   }
 }
