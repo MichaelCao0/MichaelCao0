@@ -1,8 +1,8 @@
 {
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
-  "updated_utc": "2026-12-24",
-  "fetched_at": "2026-12-24T07:33:16Z",
+  "updated_utc": "2026-12-25",
+  "fetched_at": "2026-12-25T07:47:03Z",
   "citations": 284,
   "gs_citations": 283,
   "h_index": 7,
@@ -120,8 +120,8 @@
     },
     "semantic_scholar": {
       "citations": 247,
-      "updated_utc": "2026-12-24",
-      "fetched_at": "2026-12-24T07:33:16Z"
+      "updated_utc": "2026-12-25",
+      "fetched_at": "2026-12-25T07:47:03Z"
     }
   }
 }
