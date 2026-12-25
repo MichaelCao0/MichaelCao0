@@ -2,9 +2,9 @@
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
   "updated_utc": "2026-12-25",
-  "fetched_at": "2026-12-25T07:47:03Z",
-  "citations": 284,
-  "gs_citations": 283,
+  "fetched_at": "2026-12-25T22:56:28Z",
+  "citations": 286,
+  "gs_citations": 286,
   "h_index": 7,
   "i10_index": 6,
   "papers": {
@@ -13,7 +13,7 @@
       "citations": 32,
       "gs_citations": 32,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
-      "s2_citations": 31,
+      "s2_citations": 32,
       "s2_url": "https://www.semanticscholar.org/paper/e2d3e10c56d185113ff4376b8b923cf92cccb1b7",
       "s2_paper_id": "e2d3e10c56d185113ff4376b8b923cf92cccb1b7"
     },
@@ -38,7 +38,7 @@
     "W7OEmFMy1HYC": {
       "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
       "citations": 25,
-      "gs_citations": 24,
+      "gs_citations": 25,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2_citations": 25,
       "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
@@ -46,8 +46,8 @@
     },
     "2osOgNQ5qMEC": {
       "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 92,
-      "gs_citations": 92,
+      "citations": 93,
+      "gs_citations": 93,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2_citations": 83,
       "s2_url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2",
@@ -94,8 +94,8 @@
     },
     "Y0pCki6q_DkC": {
       "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 50,
-      "gs_citations": 50,
+      "citations": 51,
+      "gs_citations": 51,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
       "s2_citations": 50,
       "s2_url": "https://www.semanticscholar.org/paper/ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a",
@@ -111,17 +111,17 @@
       "s2_paper_id": "cc98561fddf03e2713332a39c83894cc7d2cd7e5"
     }
   },
-  "s2_citations": 247,
+  "s2_citations": 248,
   "sources": {
     "google_scholar": {
-      "citations": 283,
-      "updated_utc": "2026-12-24",
-      "fetched_at": "2026-12-24T07:33:16Z"
+      "citations": 286,
+      "updated_utc": "2026-12-25",
+      "fetched_at": "2026-12-25T22:56:25Z"
     },
     "semantic_scholar": {
-      "citations": 247,
+      "citations": 248,
       "updated_utc": "2026-12-25",
-      "fetched_at": "2026-12-25T07:47:03Z"
+      "fetched_at": "2026-12-25T22:56:28Z"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T07:47:03Z",
+  "generatedAt": "2026-12-25T22:56:28Z",
   "generator": {
     "name": "CiteBeat+S2-Fusion",
     "version": "1.0.0"
@@ -11,15 +11,15 @@
     "authorId": "p-Rt0KUAAAAJ",
     "s2AuthorId": "2345895060",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en",
-    "fetchedAt": "2026-12-25T07:47:03Z"
+    "fetchedAt": "2026-12-25T22:56:28Z"
   },
   "metrics": {
-    "citations": 284,
+    "citations": 286,
     "hIndex": 7,
     "i10Index": 6,
     "paperCount": 12,
-    "gsCitations": 283,
-    "s2Citations": 247
+    "gsCitations": 286,
+    "s2Citations": 248
   },
   "period": {
     "mode": "combined",
@@ -30,8 +30,8 @@
     {
       "id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC",
       "title": "OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs",
-      "citations": 92,
-      "gsCitations": 92,
+      "citations": 93,
+      "gsCitations": 93,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2Citations": 83,
@@ -50,8 +50,8 @@
     {
       "id": "p-Rt0KUAAAAJ:Y0pCki6q_DkC",
       "title": "The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook",
-      "citations": 50,
-      "gsCitations": 50,
+      "citations": 51,
+      "gsCitations": 51,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
       "s2Citations": 50,
@@ -64,14 +64,14 @@
       "gsCitations": 32,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
-      "s2Citations": 31,
+      "s2Citations": 32,
       "s2Url": "https://www.semanticscholar.org/paper/e2d3e10c56d185113ff4376b8b923cf92cccb1b7"
     },
     {
       "id": "p-Rt0KUAAAAJ:W7OEmFMy1HYC",
       "title": "Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering Tasks with Generative Optimization",
       "citations": 25,
-      "gsCitations": 24,
+      "gsCitations": 25,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2Citations": 25,
@@ -146,20 +146,20 @@
   ],
   "trend": [
     {
-      "at": "2026-12-25T07:47:03Z",
-      "citations": 284
+      "at": "2026-12-25T22:56:28Z",
+      "citations": 286
     }
   ],
   "sources": {
     "google_scholar": {
-      "citations": 283,
-      "updated_utc": "2026-12-24",
-      "fetched_at": "2026-12-24T07:33:16Z"
+      "citations": 286,
+      "updated_utc": "2026-12-25",
+      "fetched_at": "2026-12-25T22:56:25Z"
     },
     "semantic_scholar": {
-      "citations": 247,
+      "citations": 248,
       "updated_utc": "2026-12-25",
-      "fetched_at": "2026-12-25T07:47:03Z"
+      "fetched_at": "2026-12-25T22:56:28Z"
     }
   }
 }
