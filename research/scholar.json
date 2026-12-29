@@ -1,17 +1,17 @@
 {
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
-  "updated_utc": "2026-12-28",
-  "fetched_at": "2026-12-28T08:23:34Z",
-  "citations": 286,
-  "gs_citations": 286,
-  "h_index": 7,
+  "updated_utc": "2026-12-29",
+  "fetched_at": "2026-12-29T08:30:29Z",
+  "citations": 293,
+  "gs_citations": 293,
+  "h_index": 8,
   "i10_index": 6,
   "papers": {
     "zYLM7Y9cAGgC": {
       "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation",
-      "citations": 32,
-      "gs_citations": 32,
+      "citations": 33,
+      "gs_citations": 33,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
       "s2_citations": 32,
       "s2_url": "https://www.semanticscholar.org/paper/e2d3e10c56d185113ff4376b8b923cf92cccb1b7",
@@ -28,8 +28,8 @@
     },
     "YsMSGLbcyi4C": {
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
-      "citations": 7,
-      "gs_citations": 7,
+      "citations": 8,
+      "gs_citations": 8,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
       "s2_citations": 5,
       "s2_url": "https://www.semanticscholar.org/paper/e290a53f70d7bd71e59450096bc752db6a92c9b8",
@@ -37,8 +37,8 @@
     },
     "W7OEmFMy1HYC": {
       "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
-      "citations": 25,
-      "gs_citations": 25,
+      "citations": 27,
+      "gs_citations": 27,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2_citations": 25,
       "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
@@ -46,8 +46,8 @@
     },
     "2osOgNQ5qMEC": {
       "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 93,
-      "gs_citations": 93,
+      "citations": 95,
+      "gs_citations": 95,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2_citations": 83,
       "s2_url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2",
@@ -55,8 +55,8 @@
     },
     "u5HHmVD_uO8C": {
       "title": "Safedialbench: A fine-grained safety benchmark for large language models in multi-turn dialogues with diverse jailbreak attacks",
-      "citations": 54,
-      "gs_citations": 54,
+      "citations": 55,
+      "gs_citations": 55,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894",
       "s2_citations": 35,
       "s2_url": "https://www.semanticscholar.org/paper/aa52e7a225c53f40e28a84626a369e25b3bc37a3",
@@ -114,14 +114,14 @@
   "s2_citations": 248,
   "sources": {
     "google_scholar": {
-      "citations": 286,
-      "updated_utc": "2026-12-28",
-      "fetched_at": "2026-12-28T07:56:33Z"
+      "citations": 293,
+      "updated_utc": "2026-12-29",
+      "fetched_at": "2026-12-29T08:30:22Z"
     },
     "semantic_scholar": {
       "citations": 248,
-      "updated_utc": "2026-12-28",
-      "fetched_at": "2026-12-28T08:23:34Z"
+      "updated_utc": "2026-12-29",
+      "fetched_at": "2026-12-29T08:30:29Z"
     }
   }
 }

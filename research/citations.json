@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T08:23:34Z",
+  "generatedAt": "2026-12-29T08:30:29Z",
   "generator": {
     "name": "CiteBeat+S2-Fusion",
     "version": "1.0.0"
@@ -11,14 +11,14 @@
     "authorId": "p-Rt0KUAAAAJ",
     "s2AuthorId": "2345895060",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en",
-    "fetchedAt": "2026-12-28T08:23:34Z"
+    "fetchedAt": "2026-12-29T08:30:29Z"
   },
   "metrics": {
-    "citations": 286,
-    "hIndex": 7,
+    "citations": 293,
+    "hIndex": 8,
     "i10Index": 6,
     "paperCount": 12,
-    "gsCitations": 286,
+    "gsCitations": 293,
     "s2Citations": 248
   },
   "period": {
@@ -30,8 +30,8 @@
     {
       "id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC",
       "title": "OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs",
-      "citations": 93,
-      "gsCitations": 93,
+      "citations": 95,
+      "gsCitations": 95,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2Citations": 83,
@@ -40,8 +40,8 @@
     {
       "id": "p-Rt0KUAAAAJ:u5HHmVD_uO8C",
       "title": "SafeDialBench: A Fine-Grained Safety Evaluation Benchmark for Large Language Models in Multi-Turn Dialogues with Diverse Jailbreak Attacks",
-      "citations": 54,
-      "gsCitations": 54,
+      "citations": 55,
+      "gsCitations": 55,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894",
       "s2Citations": 35,
@@ -60,8 +60,8 @@
     {
       "id": "p-Rt0KUAAAAJ:zYLM7Y9cAGgC",
       "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation",
-      "citations": 32,
-      "gsCitations": 32,
+      "citations": 33,
+      "gsCitations": 33,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
       "s2Citations": 32,
@@ -70,8 +70,8 @@
     {
       "id": "p-Rt0KUAAAAJ:W7OEmFMy1HYC",
       "title": "Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering Tasks with Generative Optimization",
-      "citations": 25,
-      "gsCitations": 25,
+      "citations": 27,
+      "gsCitations": 27,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2Citations": 25,
@@ -100,8 +100,8 @@
     {
       "id": "p-Rt0KUAAAAJ:YsMSGLbcyi4C",
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
-      "citations": 7,
-      "gsCitations": 7,
+      "citations": 8,
+      "gsCitations": 8,
       "delta": 0,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
       "s2Citations": 5,
@@ -146,20 +146,20 @@
   ],
   "trend": [
     {
-      "at": "2026-12-28T08:23:34Z",
-      "citations": 286
+      "at": "2026-12-29T08:30:29Z",
+      "citations": 293
     }
   ],
   "sources": {
     "google_scholar": {
-      "citations": 286,
-      "updated_utc": "2026-12-28",
-      "fetched_at": "2026-12-28T07:56:33Z"
+      "citations": 293,
+      "updated_utc": "2026-12-29",
+      "fetched_at": "2026-12-29T08:30:22Z"
     },
     "semantic_scholar": {
       "citations": 248,
-      "updated_utc": "2026-12-28",
-      "fetched_at": "2026-12-28T08:23:34Z"
+      "updated_utc": "2026-12-29",
+      "fetched_at": "2026-12-29T08:30:29Z"
     }
   }
 }
