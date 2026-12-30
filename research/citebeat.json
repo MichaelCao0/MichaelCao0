@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T08:56:11.210Z",
+  "generatedAt": "2026-12-30T09:23:09.524Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,53 +10,53 @@
     "provider": "scholar",
     "authorId": "p-Rt0KUAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ",
-    "fetchedAt": "2026-12-19T14:28:53.249Z"
+    "fetchedAt": "2026-12-30T08:23:19.563Z"
   },
   "metrics": {
-    "citations": 280,
-    "hIndex": 7,
+    "citations": 294,
+    "hIndex": 8,
     "i10Index": 6,
-    "paperCount": 10
+    "paperCount": 11
   },
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-19T14:28:53.249Z",
-    "citationDelta": 0
+    "citationDelta": 14
   },
   "papers": [
     {
       "id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC",
       "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 92,
-      "delta": 0,
+      "citations": 95,
+      "delta": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3A2osOgNQ5qMEC"
     },
     {
       "id": "p-Rt0KUAAAAJ:u5HHmVD_uO8C",
       "title": "Safedialbench: A fine-grained safety benchmark for large language models in multi-turn dialogues with diverse jailbreak attacks",
-      "citations": 54,
-      "delta": 0,
+      "citations": 55,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3Au5HHmVD_uO8C"
     },
     {
       "id": "p-Rt0KUAAAAJ:Y0pCki6q_DkC",
       "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 50,
-      "delta": 0,
+      "citations": 51,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AY0pCki6q_DkC"
     },
     {
       "id": "p-Rt0KUAAAAJ:zYLM7Y9cAGgC",
       "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation",
-      "citations": 32,
-      "delta": 0,
+      "citations": 33,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AzYLM7Y9cAGgC"
     },
     {
       "id": "p-Rt0KUAAAAJ:W7OEmFMy1HYC",
       "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
-      "citations": 23,
-      "delta": 0,
+      "citations": 27,
+      "delta": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AW7OEmFMy1HYC"
     },
     {
@@ -67,18 +67,18 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3A_FxGoFyzp5QC"
     },
     {
+      "id": "p-Rt0KUAAAAJ:YsMSGLbcyi4C",
+      "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
+      "citations": 9,
+      "delta": 3,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AYsMSGLbcyi4C"
+    },
+    {
       "id": "p-Rt0KUAAAAJ:roLk4NBRz8UC",
       "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
       "citations": 8,
       "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AroLk4NBRz8UC"
-    },
-    {
-      "id": "p-Rt0KUAAAAJ:YsMSGLbcyi4C",
-      "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
-      "citations": 6,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AYsMSGLbcyi4C"
     },
     {
       "id": "p-Rt0KUAAAAJ:UebtZRa9Y70C",
@@ -90,15 +90,30 @@
     {
       "id": "p-Rt0KUAAAAJ:hqOjcs7Dif8C",
       "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
-      "citations": 0,
-      "delta": 0,
+      "citations": 1,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AhqOjcs7Dif8C"
+    },
+    {
+      "id": "p-Rt0KUAAAAJ:0EnyYjriUFMC",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "citations": 0,
+      "delta": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3A0EnyYjriUFMC"
     }
   ],
   "trend": [
     {
       "at": "2026-12-19T14:28:53.249Z",
       "citations": 280
+    },
+    {
+      "at": "2026-12-29T10:04:57.223Z",
+      "citations": 293
+    },
+    {
+      "at": "2026-12-30T05:57:18.832Z",
+      "citations": 294
     }
   ]
 }
