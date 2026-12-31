@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:28:21.363Z",
+  "generatedAt": "2026-12-31T09:23:09.690Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,10 +10,10 @@
     "provider": "scholar",
     "authorId": "p-Rt0KUAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ",
-    "fetchedAt": "2026-12-30T04:28:26.074Z"
+    "fetchedAt": "2026-12-31T08:23:12.296Z"
   },
   "metrics": {
-    "citations": 294,
+    "citations": 291,
     "hIndex": 8,
     "i10Index": 6,
     "paperCount": 11
@@ -21,7 +21,7 @@
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-19T14:28:53.249Z",
-    "citationDelta": 14
+    "citationDelta": 11
   },
   "papers": [
     {
@@ -41,8 +41,8 @@
     {
       "id": "p-Rt0KUAAAAJ:Y0pCki6q_DkC",
       "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 51,
-      "delta": 1,
+      "citations": 49,
+      "delta": -1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AY0pCki6q_DkC"
     },
     {
@@ -62,8 +62,8 @@
     {
       "id": "p-Rt0KUAAAAJ:_FxGoFyzp5QC",
       "title": "Roborouter: Training-free policy routing for robotic manipulation",
-      "citations": 14,
-      "delta": 0,
+      "citations": 13,
+      "delta": -1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3A_FxGoFyzp5QC"
     },
     {
@@ -112,8 +112,16 @@
       "citations": 293
     },
     {
-      "at": "2026-12-30T04:28:26.074Z",
+      "at": "2026-12-30T05:57:18.832Z",
       "citations": 294
+    },
+    {
+      "at": "2026-12-30T20:23:12.736Z",
+      "citations": 292
+    },
+    {
+      "at": "2026-12-31T08:23:12.296Z",
+      "citations": 291
     }
   ]
 }
