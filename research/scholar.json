@@ -2,7 +2,7 @@
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
   "updated_utc": "2026-12-31",
-  "fetched_at": "2026-12-31T09:23:32Z",
+  "fetched_at": "2026-12-31T09:34:40Z",
   "citations": 292,
   "gs_citations": 291,
   "h_index": 8,
@@ -15,8 +15,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
       "s2_citations": 32,
       "s2_url": "https://www.semanticscholar.org/paper/e2d3e10c56d185113ff4376b8b923cf92cccb1b7",
-      "s2_paper_id": "e2d3e10c56d185113ff4376b8b923cf92cccb1b7",
-      "delta": 1
+      "s2_paper_id": "e2d3e10c56d185113ff4376b8b923cf92cccb1b7"
     },
     "roLk4NBRz8UC": {
       "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
@@ -34,8 +33,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
       "s2_citations": 5,
       "s2_url": "https://www.semanticscholar.org/paper/e290a53f70d7bd71e59450096bc752db6a92c9b8",
-      "s2_paper_id": "e290a53f70d7bd71e59450096bc752db6a92c9b8",
-      "delta": 3
+      "s2_paper_id": "e290a53f70d7bd71e59450096bc752db6a92c9b8"
     },
     "W7OEmFMy1HYC": {
       "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
@@ -44,8 +42,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2_citations": 25,
       "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
-      "s2_paper_id": "79751c9c6ec72a5d6cef9f47178646f22d068e4a",
-      "delta": 4
+      "s2_paper_id": "79751c9c6ec72a5d6cef9f47178646f22d068e4a"
     },
     "2osOgNQ5qMEC": {
       "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
@@ -54,8 +51,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2_citations": 85,
       "s2_url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2",
-      "s2_paper_id": "b74307e11deeda40470b20685bb9808379e18cb2",
-      "delta": 3
+      "s2_paper_id": "b74307e11deeda40470b20685bb9808379e18cb2"
     },
     "u5HHmVD_uO8C": {
       "title": "Safedialbench: A fine-grained safety benchmark for large language models in multi-turn dialogues with diverse jailbreak attacks",
@@ -64,8 +60,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894",
       "s2_citations": 35,
       "s2_url": "https://www.semanticscholar.org/paper/aa52e7a225c53f40e28a84626a369e25b3bc37a3",
-      "s2_paper_id": "aa52e7a225c53f40e28a84626a369e25b3bc37a3",
-      "delta": 1
+      "s2_paper_id": "aa52e7a225c53f40e28a84626a369e25b3bc37a3"
     },
     "lvsg-bench": {
       "title": "LVSG-Bench: Grounded Long-Form Video-to-Script Generation with Scene and Event Diagnostics",
@@ -86,8 +81,7 @@
       "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
       "citations": 1,
       "gs_citations": 1,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16431809632511750166",
-      "delta": 1
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16431809632511750166"
     },
     "UebtZRa9Y70C": {
       "title": "Stabilizing language models under continual learning via condition-anchored distillation",
@@ -122,13 +116,12 @@
     "google_scholar": {
       "citations": 291,
       "updated_utc": "2026-12-31",
-      "fetched_at": "2026-12-31T08:23:12.296Z"
+      "fetched_at": "2026-12-31T09:34:40Z"
     },
     "semantic_scholar": {
       "citations": 251,
       "updated_utc": "2026-12-31",
-      "fetched_at": "2026-12-31T09:23:32Z"
+      "fetched_at": "2026-12-31T09:34:40Z"
     }
-  },
-  "citation_delta": 11
+  }
 }
