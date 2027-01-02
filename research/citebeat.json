@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T10:50:10.540Z",
+  "generatedAt": "2027-01-02T12:08:36.228Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,10 +10,10 @@
     "provider": "scholar",
     "authorId": "p-Rt0KUAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ",
-    "fetchedAt": "2027-01-01T16:50:22.437Z"
+    "fetchedAt": "2027-01-02T11:08:42.805Z"
   },
   "metrics": {
-    "citations": 294,
+    "citations": 301,
     "hIndex": 8,
     "i10Index": 6,
     "paperCount": 11
@@ -21,14 +21,14 @@
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-19T14:28:53.249Z",
-    "citationDelta": 14
+    "citationDelta": 21
   },
   "papers": [
     {
       "id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC",
       "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 96,
-      "delta": 4,
+      "citations": 100,
+      "delta": 8,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3A2osOgNQ5qMEC"
     },
     {
@@ -41,8 +41,8 @@
     {
       "id": "p-Rt0KUAAAAJ:Y0pCki6q_DkC",
       "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 51,
-      "delta": 1,
+      "citations": 52,
+      "delta": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AY0pCki6q_DkC"
     },
     {
@@ -55,8 +55,8 @@
     {
       "id": "p-Rt0KUAAAAJ:W7OEmFMy1HYC",
       "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
-      "citations": 27,
-      "delta": 4,
+      "citations": 28,
+      "delta": 5,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AW7OEmFMy1HYC"
     },
     {
@@ -76,8 +76,8 @@
     {
       "id": "p-Rt0KUAAAAJ:roLk4NBRz8UC",
       "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
-      "citations": 8,
-      "delta": 0,
+      "citations": 9,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AroLk4NBRz8UC"
     },
     {
@@ -112,16 +112,24 @@
       "citations": 293
     },
     {
-      "at": "2026-12-30T04:28:26.074Z",
+      "at": "2026-12-30T05:57:18.832Z",
       "citations": 294
     },
     {
-      "at": "2026-12-31T04:28:22.752Z",
+      "at": "2026-12-30T20:23:12.736Z",
+      "citations": 292
+    },
+    {
+      "at": "2026-12-31T08:23:12.296Z",
       "citations": 291
     },
     {
-      "at": "2027-01-01T16:50:22.437Z",
+      "at": "2027-01-01T21:18:44.012Z",
       "citations": 294
+    },
+    {
+      "at": "2027-01-02T11:08:42.805Z",
+      "citations": 301
     }
   ]
 }
