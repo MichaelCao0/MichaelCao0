@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T11:23:10.497Z",
+  "generatedAt": "2027-01-02T10:50:10.540Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,10 +10,10 @@
     "provider": "scholar",
     "authorId": "p-Rt0KUAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ",
-    "fetchedAt": "2026-12-31T20:23:11.593Z"
+    "fetchedAt": "2027-01-01T16:50:22.437Z"
   },
   "metrics": {
-    "citations": 291,
+    "citations": 294,
     "hIndex": 8,
     "i10Index": 6,
     "paperCount": 11
@@ -21,14 +21,14 @@
   "period": {
     "mode": "manual",
     "startedAt": "2026-12-19T14:28:53.249Z",
-    "citationDelta": 11
+    "citationDelta": 14
   },
   "papers": [
     {
       "id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC",
       "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 95,
-      "delta": 3,
+      "citations": 96,
+      "delta": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3A2osOgNQ5qMEC"
     },
     {
@@ -41,8 +41,8 @@
     {
       "id": "p-Rt0KUAAAAJ:Y0pCki6q_DkC",
       "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 49,
-      "delta": -1,
+      "citations": 51,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p-Rt0KUAAAAJ&citation_for_view=p-Rt0KUAAAAJ%3AY0pCki6q_DkC"
     },
     {
@@ -112,16 +112,16 @@
       "citations": 293
     },
     {
-      "at": "2026-12-30T05:57:18.832Z",
+      "at": "2026-12-30T04:28:26.074Z",
       "citations": 294
     },
     {
-      "at": "2026-12-30T20:23:12.736Z",
-      "citations": 292
+      "at": "2026-12-31T04:28:22.752Z",
+      "citations": 291
     },
     {
-      "at": "2026-12-31T08:23:12.296Z",
-      "citations": 291
+      "at": "2027-01-01T16:50:22.437Z",
+      "citations": 294
     }
   ]
 }
