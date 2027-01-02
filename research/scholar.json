@@ -2,9 +2,9 @@
   "source": "Google Scholar + Semantic Scholar",
   "scholar_user": "p-Rt0KUAAAAJ",
   "updated_utc": "2027-01-02",
-  "fetched_at": "2027-01-02T10:50:21Z",
-  "citations": 294,
-  "gs_citations": 294,
+  "fetched_at": "2027-01-02T12:08:46Z",
+  "citations": 301,
+  "gs_citations": 301,
   "h_index": 8,
   "i10_index": 6,
   "papers": {
@@ -20,12 +20,13 @@
     },
     "roLk4NBRz8UC": {
       "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
-      "citations": 8,
-      "gs_citations": 8,
+      "citations": 9,
+      "gs_citations": 9,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17713668957479554074",
       "s2_citations": 8,
       "s2_url": "https://www.semanticscholar.org/paper/9114866a88038273e9c83240736fea8550f5ec92",
-      "s2_paper_id": "9114866a88038273e9c83240736fea8550f5ec92"
+      "s2_paper_id": "9114866a88038273e9c83240736fea8550f5ec92",
+      "delta": 1
     },
     "YsMSGLbcyi4C": {
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
@@ -39,23 +40,23 @@
     },
     "W7OEmFMy1HYC": {
       "title": "Frontier-eng: Benchmarking self-evolving agents on real-world engineering tasks with generative optimization",
-      "citations": 27,
-      "gs_citations": 27,
+      "citations": 28,
+      "gs_citations": 28,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2_citations": 25,
       "s2_url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a",
       "s2_paper_id": "79751c9c6ec72a5d6cef9f47178646f22d068e4a",
-      "delta": 4
+      "delta": 5
     },
     "2osOgNQ5qMEC": {
       "title": "Omnivideobench: Towards audio-visual understanding evaluation for omni mllms, 2025a",
-      "citations": 96,
-      "gs_citations": 96,
+      "citations": 100,
+      "gs_citations": 100,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2_citations": 90,
       "s2_url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2",
       "s2_paper_id": "b74307e11deeda40470b20685bb9808379e18cb2",
-      "delta": 4
+      "delta": 8
     },
     "u5HHmVD_uO8C": {
       "title": "Safedialbench: A fine-grained safety benchmark for large language models in multi-turn dialogues with diverse jailbreak attacks",
@@ -100,13 +101,13 @@
     },
     "Y0pCki6q_DkC": {
       "title": "The latent space: Foundation, evolution, mechanism, ability, and outlook",
-      "citations": 51,
-      "gs_citations": 51,
+      "citations": 52,
+      "gs_citations": 52,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
       "s2_citations": 50,
       "s2_url": "https://www.semanticscholar.org/paper/ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a",
       "s2_paper_id": "ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a",
-      "delta": 1
+      "delta": 2
     },
     "_FxGoFyzp5QC": {
       "title": "Roborouter: Training-free policy routing for robotic manipulation",
@@ -121,15 +122,15 @@
   "s2_citations": 256,
   "sources": {
     "google_scholar": {
-      "citations": 294,
-      "updated_utc": "2027-01-01",
-      "fetched_at": "2027-01-01T16:50:22.437Z"
+      "citations": 301,
+      "updated_utc": "2027-01-02",
+      "fetched_at": "2027-01-02T11:08:42.805Z"
     },
     "semantic_scholar": {
       "citations": 256,
       "updated_utc": "2027-01-02",
-      "fetched_at": "2027-01-02T10:50:21Z"
+      "fetched_at": "2027-01-02T12:08:46Z"
     }
   },
-  "citation_delta": 14
+  "citation_delta": 21
 }

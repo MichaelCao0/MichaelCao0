@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T10:50:21Z",
+  "generatedAt": "2027-01-02T12:08:46Z",
   "generator": {
     "name": "CiteBeat+S2-Fusion",
     "version": "1.0.0"
@@ -11,28 +11,28 @@
     "authorId": "p-Rt0KUAAAAJ",
     "s2AuthorId": "2345895060",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en",
-    "fetchedAt": "2027-01-02T10:50:21Z"
+    "fetchedAt": "2027-01-02T12:08:46Z"
   },
   "metrics": {
-    "citations": 294,
+    "citations": 301,
     "hIndex": 8,
     "i10Index": 6,
     "paperCount": 12,
-    "gsCitations": 294,
+    "gsCitations": 301,
     "s2Citations": 256
   },
   "period": {
     "mode": "combined",
     "startedAt": null,
-    "citationDelta": 14
+    "citationDelta": 21
   },
   "papers": [
     {
       "id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC",
       "title": "OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs",
-      "citations": 96,
-      "gsCitations": 96,
-      "delta": 4,
+      "citations": 100,
+      "gsCitations": 100,
+      "delta": 8,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
       "s2Citations": 90,
       "s2Url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2"
@@ -50,9 +50,9 @@
     {
       "id": "p-Rt0KUAAAAJ:Y0pCki6q_DkC",
       "title": "The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook",
-      "citations": 51,
-      "gsCitations": 51,
-      "delta": 1,
+      "citations": 52,
+      "gsCitations": 52,
+      "delta": 2,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
       "s2Citations": 50,
       "s2Url": "https://www.semanticscholar.org/paper/ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a"
@@ -70,9 +70,9 @@
     {
       "id": "p-Rt0KUAAAAJ:W7OEmFMy1HYC",
       "title": "Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering Tasks with Generative Optimization",
-      "citations": 27,
-      "gsCitations": 27,
-      "delta": 4,
+      "citations": 28,
+      "gsCitations": 28,
+      "delta": 5,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2Citations": 25,
       "s2Url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a"
@@ -88,6 +88,16 @@
       "s2Url": "https://www.semanticscholar.org/paper/cc98561fddf03e2713332a39c83894cc7d2cd7e5"
     },
     {
+      "id": "p-Rt0KUAAAAJ:roLk4NBRz8UC",
+      "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
+      "citations": 9,
+      "gsCitations": 9,
+      "delta": 1,
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17713668957479554074",
+      "s2Citations": 8,
+      "s2Url": "https://www.semanticscholar.org/paper/9114866a88038273e9c83240736fea8550f5ec92"
+    },
+    {
       "id": "p-Rt0KUAAAAJ:YsMSGLbcyi4C",
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
       "citations": 9,
@@ -96,16 +106,6 @@
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
       "s2Citations": 5,
       "s2Url": "https://www.semanticscholar.org/paper/e290a53f70d7bd71e59450096bc752db6a92c9b8"
-    },
-    {
-      "id": "p-Rt0KUAAAAJ:roLk4NBRz8UC",
-      "title": "AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
-      "citations": 8,
-      "gsCitations": 8,
-      "delta": 0,
-      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17713668957479554074",
-      "s2Citations": 8,
-      "s2Url": "https://www.semanticscholar.org/paper/9114866a88038273e9c83240736fea8550f5ec92"
     },
     {
       "id": "p-Rt0KUAAAAJ:hqOjcs7Dif8C",
@@ -146,20 +146,20 @@
   ],
   "trend": [
     {
-      "at": "2027-01-02T10:50:21Z",
-      "citations": 294
+      "at": "2027-01-02T12:08:46Z",
+      "citations": 301
     }
   ],
   "sources": {
     "google_scholar": {
-      "citations": 294,
-      "updated_utc": "2027-01-01",
-      "fetched_at": "2027-01-01T16:50:22.437Z"
+      "citations": 301,
+      "updated_utc": "2027-01-02",
+      "fetched_at": "2027-01-02T11:08:42.805Z"
     },
     "semantic_scholar": {
       "citations": 256,
       "updated_utc": "2027-01-02",
-      "fetched_at": "2027-01-02T10:50:21Z"
+      "fetched_at": "2027-01-02T12:08:46Z"
     }
   }
 }
