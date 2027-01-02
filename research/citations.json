@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T10:49:25Z",
+  "generatedAt": "2027-01-02T10:50:21Z",
   "generator": {
     "name": "CiteBeat+S2-Fusion",
     "version": "1.0.0"
@@ -11,30 +11,30 @@
     "authorId": "p-Rt0KUAAAAJ",
     "s2AuthorId": "2345895060",
     "profileUrl": "https://scholar.google.com/citations?user=p-Rt0KUAAAAJ&hl=en",
-    "fetchedAt": "2027-01-01T10:49:25Z"
+    "fetchedAt": "2027-01-02T10:50:21Z"
   },
   "metrics": {
-    "citations": 292,
+    "citations": 294,
     "hIndex": 8,
     "i10Index": 6,
     "paperCount": 12,
-    "gsCitations": 291,
-    "s2Citations": 253
+    "gsCitations": 294,
+    "s2Citations": 256
   },
   "period": {
     "mode": "combined",
     "startedAt": null,
-    "citationDelta": 0
+    "citationDelta": 14
   },
   "papers": [
     {
       "id": "p-Rt0KUAAAAJ:2osOgNQ5qMEC",
       "title": "OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs",
-      "citations": 95,
-      "gsCitations": 95,
-      "delta": 0,
+      "citations": 96,
+      "gsCitations": 96,
+      "delta": 4,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14608674073757441090,17812424618293257815,2738140945755848585",
-      "s2Citations": 87,
+      "s2Citations": 90,
       "s2Url": "https://www.semanticscholar.org/paper/b74307e11deeda40470b20685bb9808379e18cb2"
     },
     {
@@ -42,7 +42,7 @@
       "title": "SafeDialBench: A Fine-Grained Safety Evaluation Benchmark for Large Language Models in Multi-Turn Dialogues with Diverse Jailbreak Attacks",
       "citations": 55,
       "gsCitations": 55,
-      "delta": 0,
+      "delta": 1,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=956542987779571029,11174377281617190894",
       "s2Citations": 35,
       "s2Url": "https://www.semanticscholar.org/paper/aa52e7a225c53f40e28a84626a369e25b3bc37a3"
@@ -50,9 +50,9 @@
     {
       "id": "p-Rt0KUAAAAJ:Y0pCki6q_DkC",
       "title": "The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook",
-      "citations": 50,
-      "gsCitations": 49,
-      "delta": 0,
+      "citations": 51,
+      "gsCitations": 51,
+      "delta": 1,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5981428289540025412,756074371881393365,11551412551554389963",
       "s2Citations": 50,
       "s2Url": "https://www.semanticscholar.org/paper/ac3f8973d4e7fba2f7c071b220f3b67b25c96d9a"
@@ -62,7 +62,7 @@
       "title": "T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation",
       "citations": 33,
       "gsCitations": 33,
-      "delta": 0,
+      "delta": 1,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13949479954395574661",
       "s2Citations": 32,
       "s2Url": "https://www.semanticscholar.org/paper/e2d3e10c56d185113ff4376b8b923cf92cccb1b7"
@@ -72,7 +72,7 @@
       "title": "Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering Tasks with Generative Optimization",
       "citations": 27,
       "gsCitations": 27,
-      "delta": 0,
+      "delta": 4,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1765953663516271874",
       "s2Citations": 25,
       "s2Url": "https://www.semanticscholar.org/paper/79751c9c6ec72a5d6cef9f47178646f22d068e4a"
@@ -92,7 +92,7 @@
       "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Reliability Calibration for Long-Form Omni Hallucination",
       "citations": 9,
       "gsCitations": 9,
-      "delta": 0,
+      "delta": 3,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2950978931883678230",
       "s2Citations": 5,
       "s2Url": "https://www.semanticscholar.org/paper/e290a53f70d7bd71e59450096bc752db6a92c9b8"
@@ -112,7 +112,7 @@
       "title": "From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning",
       "citations": 1,
       "gsCitations": 1,
-      "delta": 0,
+      "delta": 1,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16431809632511750166"
     },
     {
@@ -146,20 +146,20 @@
   ],
   "trend": [
     {
-      "at": "2027-01-01T10:49:25Z",
-      "citations": 292
+      "at": "2027-01-02T10:50:21Z",
+      "citations": 294
     }
   ],
   "sources": {
     "google_scholar": {
-      "citations": 291,
+      "citations": 294,
       "updated_utc": "2027-01-01",
-      "fetched_at": "2027-01-01T08:36:07Z"
+      "fetched_at": "2027-01-01T16:50:22.437Z"
     },
     "semantic_scholar": {
-      "citations": 253,
-      "updated_utc": "2027-01-01",
-      "fetched_at": "2027-01-01T10:49:25Z"
+      "citations": 256,
+      "updated_utc": "2027-01-02",
+      "fetched_at": "2027-01-02T10:50:21Z"
     }
   }
 }
